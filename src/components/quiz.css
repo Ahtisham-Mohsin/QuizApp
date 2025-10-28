@@ -1,0 +1,66 @@
+.par{
+    width:40%;
+    margin: 10% 30% 6% 30%;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid black;
+    border-radius:10px;
+    gap: 20px;
+    padding: 30px ;
+    background-color:bisque;
+}
+.par h1{
+    text-align: center;
+}
+.par ul li{
+    background-color: white ;
+    display: flex;
+    margin-bottom:20px;
+    margin-right: 40px;
+    padding:10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bolder;
+    font-size: 19px;
+}
+.par button{
+   
+    padding: 10px;
+     border-radius:10px;
+    font-size: larger;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
+    background-color: lightpink;
+    
+}
+.index{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+.correct{
+    background-color: #4CAF50 !important;
+}
+.wrong{
+    background-color: #F44336 !important;
+}
+.show{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.show h2{
+ font-size: 25px;
+ font-weight:800;
+}
+.show button{
+    font-size: larger;
+    font-weight: bold;
+    border-radius:10px;
+    border: 2px solid black;
+    cursor: pointer;
+}
